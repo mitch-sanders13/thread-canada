@@ -14,8 +14,8 @@
       "settings": {
         "enable_header_overlap": false,
         "url": "shopify://collections/daisy",
-        "image_background_desktop": "shopify://shop_images/Desktop_DAISY_Hero_desktop.png",
-        "image_background_mobile": "shopify://shop_images/Desktop_DAISY_Hero_mobile.png",
+        "image_background_desktop": "shopify://shop_images/CAevergreen_hero_desktop_1.png",
+        "image_background_mobile": "shopify://shop_images/bogo26_mobile_hero_1.jpg",
         "show_entire_image": false,
         "enable_lazy_loading": false,
         "show_video_background_mobile": true,
