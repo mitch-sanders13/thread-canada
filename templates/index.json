@@ -13,7 +13,7 @@
       "type": "banner",
       "settings": {
         "enable_header_overlap": false,
-        "url": "shopify://collections/daisy",
+        "url": "shopify://collections/best-sellers",
         "image_background_desktop": "shopify://shop_images/CAevergreen_hero_desktop_2.png",
         "image_background_mobile": "shopify://shop_images/bogo26_mobile_hero_1.jpg",
         "show_entire_image": false,
