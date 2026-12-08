@@ -19,7 +19,7 @@
     "text_FgGKR7": {
       "type": "text",
       "custom_css": [
-        ".btn {display: none; }"
+        ".btn {display: none;}"
       ],
       "name": "Rich text",
       "settings": {
@@ -37,10 +37,32 @@
         "content_x_alignment": "text-center justify-center",
         "visibility": ""
       }
+    },
+    "1796755417a9e5dd70": {
+      "type": "apps",
+      "blocks": {
+        "redo_redo_contact_form_W7NTAB": {
+          "type": "shopify://apps/redo/blocks/redo_contact_form/c613644b-6df4-4d11-b336-43a5c06745a1",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "redo_redo_contact_form_W7NTAB"
+      ],
+      "settings": {
+        "spacing_top": 100,
+        "spacing_bottom": 100,
+        "color_scheme": "color__bg-body color__text",
+        "color_border": "color__border-divider-1",
+        "style_border": "border--b-width",
+        "layout_horizontal": "window",
+        "layout_padding": false
+      }
     }
   },
   "order": [
     "contact",
-    "text_FgGKR7"
+    "text_FgGKR7",
+    "1796755417a9e5dd70"
   ]
 }
