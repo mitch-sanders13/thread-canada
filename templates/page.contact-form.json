@@ -9,13 +9,6 @@
  */
 {
   "sections": {
-    "contact": {
-      "type": "page__contact",
-      "settings": {
-        "color_scheme": "color__bg-body color__text",
-        "layout_horizontal": "window--narrow"
-      }
-    },
     "text_FgGKR7": {
       "type": "text",
       "custom_css": [
@@ -61,8 +54,7 @@
     }
   },
   "order": [
-    "contact",
-    "text_FgGKR7",
-    "1796755417a9e5dd70"
+    "1796755417a9e5dd70",
+    "text_FgGKR7"
   ]
 }
